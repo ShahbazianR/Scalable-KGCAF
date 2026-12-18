@@ -33,11 +33,18 @@ This repository is organized into core utility modules and dataset-specific exec
 ---
 
 ## 2. Citation
+
+[Read the published article](https://doi.org/10.1016/j.cie.2026.112282) in *Computers & Industrial Engineering*.
+
+```bibtex
 @article{KGCAF2026,
-  title={Scalable Knowledge-Guided Framework for Large Multi-Depot Vehicle Routing},
-  author={Narges et al.},
-  journal={Computers \& Industrial Engineering},
-  year={2026},
-  doi={10.1016/j.cie.2026.110483},
-  url={https://www.sciencedirect.com/science/article/pii/S0360835226004833}
+  author = {Movahedkor, Narges and Shahbazian, Reza and Guerriero, Francesca},
+  title = {Scalable knowledge-guided framework for large multi-depot vehicle routing},
+  journal = {Computers \& Industrial Engineering},
+  volume = {220},
+  pages = {112282},
+  year = {2026},
+  doi = {10.1016/j.cie.2026.112282},
+  url = {https://doi.org/10.1016/j.cie.2026.112282}
 }
+```
